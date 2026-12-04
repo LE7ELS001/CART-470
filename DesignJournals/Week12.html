@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Design Journal</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <div class="color-bar"></div>
+
+    <main class="journal">
+
+        <header class="top-info">
+            <a href="../index.html" class="home-link">
+                CART 470<br>
+                Design Journal
+            </a>
+
+            <div>
+                Fall 2026
+            </div>
+        </header>
+
+
+        <section class="intro">
+
+            <h1>
+                Week 12<br>
+                Design Journal
+            </h1>
+
+            <div class="project-info">
+
+                <div>
+                    <span>Name</span>
+                    <p>Junming He</p>
+                </div>
+
+                <div>
+                    <span>Project</span>
+                    <p>Hochelaga Archipelago</p>
+                </div>
+
+                <div>
+                    <span>Date</span>
+                    <p>November 30, 2026</p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <section class="journal-content">
+
+            <h2>Improving the Discoverability of Small Islands</h2>
+            <p>
+                In the original map design, due to the geographical locations, sizes, and proximity of the islands, some
+                island names
+                were placed over other islands. Although thin leader lines were used to indicate which island each name
+                belonged to,
+                this still increased the cognitive load for users. In particular, users who are unfamiliar with the
+                geography of the
+                region would need to make an additional effort to understand the relationship between each label and its
+                corresponding
+                island.
+            </p>
+            <p>
+                Another issue was that some islands were too small to be easily noticed or selected in the initial map
+                view. Users would
+                often need to zoom in before they could identify and interact with these islands. However, if users were
+                unaware of the
+                existence of these islands in the first place, they might not have a reason to zoom in and explore them.
+
+                To address these issues, I decided to use a four-pointed star icon to temporarily replace the names of
+                certain small
+                islands at lower zoom levels. The icon not only improves the discoverability of these islands but also
+                provides a more
+                visible and accessible interaction target.
+            </p>
+
+            <p>
+                As users zoom in, the icon gradually fades out and is replaced by the corresponding island name. This
+                approach reduces
+                visual clutter in the initial map view while providing more detailed geographical information as users
+                continue their
+                exploration.
+            </p>
+
+            <section class="image-section">
+                <div class="image-gallery">
+                    <img src="../Assets/images/Week12/1.png" alt="Research image 1">
+                    <img src="../Assets/images/Week12/2.png" alt="Research image 1">
+                </div>
+            </section>
+
+
+            <section class="video-section">
+
+                <h3>Prototype Demo</h3>
+
+                <p>
+                    The following video demonstrates the demo.
+                </p>
+
+                <video class="demo-video" controls>
+                    <source src="../Assets/images/Week12/demo.mp4" type="video/mp4">
+                    Your browser does not support HTML video.
+                </video>
+
+            </section>
+
+
+            <h3>Design Trade-offs</h3>
+            <p>
+                However, this design also involves certain trade-offs.
+            </p>
+
+            <p>
+                First, it sacrifices a certain degree of completeness in the visual presentation of geographical
+                information. Since the
+                icon is visually larger than the small island itself, it inevitably covers part or all of the island's
+                original outline,
+                making it more difficult for users to observe its actual shape and size in the initial map view.
+                Although the
+                geographical information is not removed and becomes visible again as users zoom in, its presentation is
+                temporarily
+                limited.
+            </p>
+
+            <p>
+                Second, introducing icons also compromises the geographical realism of the map to some extent. Although
+                I tried to make
+                the icons visually consistent with the existing map style, they are still artificial symbols introduced
+                for interaction
+                purposes rather than elements of the actual geographical environment. If the project's objective is to
+                reproduce the
+                geographical landscape as faithfully as possible, this design would represent a compromise.
+            </p>
+
+
+            <p>
+                Ultimately, this design involves balancing the completeness of geographical information, geographical
+                realism, and the
+                usability of an interactive map. I would like to present both the intended improvements and their
+                associated trade-offs
+                to the client, so that we can determine whether sacrificing a certain degree of geographical
+                completeness and realism in
+                exchange for better discoverability and usability aligns with the overall goals of the project.
+            </p>
+
+
+
+            <div class="lightbox" id="lightbox">
+                <span class="close">&times;</span>
+                <img class="lightbox-image" id="lightbox-image" alt="">
+            </div>
+
+
+
+
+
+    </main>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>

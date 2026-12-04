@@ -363,6 +363,28 @@ body {
 
 }
 
+.video-section {
+    margin-top: 48px;
+    margin-bottom: 48px;
+}
+
+.video-section h2 {
+    margin-top: 0;
+    margin-bottom: 16px;
+}
+
+.video-section p {
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+.demo-video {
+    width: 100%;
+    display: block;
+    margin-top: 0;
+    background: #000;
+}
+
 
 /* 手机 */
 
